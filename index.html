@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travelz – Explore the World</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+      <span>Travelz</span>
+    </div>
+    <button class="nav-toggle">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SLIDER -->
+  <header class="hero-slider" id="home">
+    <div class="hero-slide active" style="background-image:url('images/Peruimage.png')">
+      <div class="hero-overlay dark">
+        <h1>
+          <span class="typed" id="typed-text"></span>
+          <div class="hero-place">Machu Picchu, Peru</div>
+        </h1>
+        <p>See the mystical lost city in the high Andes, a journey of a lifetime</p>
+        <a href="#destinations" class="cta-btn">Start Exploring</a>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:url('images/Jordanimage.png')">
+      <div class="hero-overlay dark">
+        <h1>
+          <span class="typed" id="typed-text2"></span>
+          <div class="hero-place">Petra, Jordan</div>
+        </h1>
+        <p>Walk the ancient rose-red city carved into desert cliffs</p>
+        <a href="#destinations" class="cta-btn">Book a Tour</a>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:url('images/WhiteCityimage.png')">
+      <div class="hero-overlay dark">
+        <h1>
+          <span class="typed" id="typed-text3"></span>
+          <div class="hero-place">Santorini, Greece</div>
+        </h1>
+        <p>Marvel at whitewashed beauty and legendary sunsets by the Aegean Sea</p>
+        <a href="#destinations" class="cta-btn">Plan a Trip</a>
+      </div>
+    </div>
+    <div class="slider-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section id="features" class="features" data-aos="fade-up">
+    <div>
+      <i class="fa-solid fa-plane fa-2x"></i>
+      <h4>Flexible Booking</h4>
+      <p>Simple, fast, and secure booking for every traveler</p>
+    </div>
+    <div>
+      <i class="fa-solid fa-earth-asia fa-2x"></i>
+      <h4>Global Destinations</h4>
+      <p>From deserts to the Alps — we cover it all</p>
+    </div>
+    <div>
+      <i class="fa-solid fa-headset fa-2x"></i>
+      <h4>Expert Support</h4>
+      <p>Our travel experts are ready to guide you anytime</p>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section id="destinations" data-aos="fade-up">
+    <h2>Trending Destinations</h2>
+    <div class="destinations">
+      <div class="destination-card" data-aos="zoom-in">
+        <img src="images/Peruimage.png" alt="Peru"/>
+        <h3>Machu Picchu</h3>
+        <p>Mystical ruins perched in the Andes. Inca legacy meets modern marvel.</p>
+      </div>
+      <div class="destination-card" data-aos="zoom-in">
+        <img src="images/Jordanimage.png" alt="Petra"/>
+        <h3>Petra</h3>
+        <p>Ancient rose city, hidden behind desert canyons — a wonder of the world.</p>
+      </div>
+      <div class="destination-card" data-aos="zoom-in">
+        <img src="images/Romeimage.png" alt="Rome"/>
+        <h3>Rome</h3>
+        <p>From the Colosseum to pasta strolls—eternal city energy awaits.</p>
+      </div>
+      <div class="destination-card" data-aos="zoom-in">
+        <img src="images/SaharaDesertimage.png" alt="Sahara"/>
+        <h3>Sahara Dunes</h3>
+        <p>Ride camels and see golden sands stretch beyond imagination.</p>
+      </div>
+      <div class="destination-card" data-aos="zoom-in">
+        <img src="images/WhiteCityimage.png" alt="Santorini"/>
+        <h3>Santorini</h3>
+        <p>Stay in iconic white-and-blue villages above the azure Aegean.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="testimonials-section" data-aos="fade-up">
+    <h2>Traveler Stories</h2>
+    <div class="testimonials-carousel">
+      <div class="testimonial-card active">
+        <img src="images/Romeimage.png" alt="Traveler"/>
+        <p>
+          “Travelz planned the Rome trip perfectly. Colosseum at sunset—breathtaking! Will return with them next spring.”
+        </p>
+        <div class="testi-profile">
+          
+          <span>- Sunita R.</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <img src="images/WhiteCityimage.png" alt="Traveler"/>
+        <p>
+          “Santorini was even better than Instagram. The hotel view, the local food, and total peace. We loved every moment!”
+        </p>
+        <div class="testi-profile">
+
+          <span>- Michael H.</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <img src="images/Peruimage.png" alt="Traveler"/>
+        <p>
+          “Never thought I'd manage the Inca Trail—thank you for guides who encouraged me all the way to Machu Picchu's sunrise.”
+        </p>
+        <div class="testi-profile">
+          
+          <span>- Liana C.</span>
+        </div>
+      </div>
+      <button class="testimonial-arrow left">&lt;</button>
+      <button class="testimonial-arrow right">&gt;</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-contact" data-aos="fade-up">
+      <h3>Get Travel Updates</h3>
+      <form>
+        <input type="email" placeholder="Your email" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <div class="footer-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+    <p>&copy; 2025 Travelz Crafted for explorers</p>
+  </footer>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
